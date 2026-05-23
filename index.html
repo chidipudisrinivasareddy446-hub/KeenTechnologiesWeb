@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Keen Technologies | Precision Hardware Manufacturing</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="hero-section">
+      <nav class="navbar">
+        <div class="brand">Keen Technologies</div>
+        <ul class="nav-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Work</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a class="button button-secondary" href="login.html">Login</a>
+        </div>
+      </nav>
+
+      <div class="hero-content">
+        <p class="eyebrow">Precision Manufacturing for Hardware Leaders</p>
+        <h1>Custom tools, parts, and supply chain delivery built to order.</h1>
+        <p class="hero-copy">
+          Keen Technologies produces high-quality components, tools, and industrial
+          parts while tracking orders, inventory, and project status from start to finish.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="login.html">Company Login</a>
+          <a class="button button-secondary" href="#contact">Request Quote</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="section access-section">
+      <div class="section-intro">
+        <p class="section-label">Access the Site</p>
+        <h2>Download the project or open it directly from your browser.</h2>
+      </div>
+      <div class="hero-actions">
+        <a class="button button-primary" href="KeenTechnologiesWebsite.zip" download>Download ZIP</a>
+        <a class="button button-secondary" href="index.html">Open Website</a>
+      </div>
+      <p class="form-help">Use the download on desktop, transfer it to mobile, or load this page directly in any browser.</p>
+    </section>
+
+    <main>
+      <section id="services" class="section services-section">
+        <div class="section-intro">
+          <p class="section-label">What We Do</p>
+          <h2>Design, build, and deliver hardware with precision and pace.</h2>
+        </div>
+        <div class="cards-grid">
+          <article class="card">
+            <h3>Custom Fabrication</h3>
+            <p>
+              Manufacture specially machined parts, jigs, fixtures, and tooling for your production line.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Order Management</h3>
+            <p>
+              Track purchase orders, production status, and pending tool counts from one easy company portal.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Supply & Delivery</h3>
+            <p>
+              Source raw materials, manage supplier invoices, and ship completed goods on schedule.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="section about-section">
+        <div class="about-grid">
+          <div>
+            <p class="section-label">About Keen</p>
+            <h2>We turn production requests into finished hardware reliably.</h2>
+            <p>
+              As a specialized hardware manufacturer, Keen Technologies supports clients who need accurate parts, responsive order tracking, and clear financial visibility for their operations.
+            </p>
+          </div>
+          <div class="about-highlights">
+            <div class="highlight">
+              <strong>Order visibility</strong>
+              <span>for every job, from quote to shipment.</span>
+            </div>
+            <div class="highlight">
+              <strong>Cost control</strong>
+              <span>with real-time spending and supplier tracking.</span>
+            </div>
+            <div class="highlight">
+              <strong>Production accuracy</strong>
+              <span>maintained throughout machining, assembly, and delivery.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section projects-section">
+        <div class="section-intro">
+          <p class="section-label">Sample Work</p>
+          <h2>Manufacturing projects that demonstrate our expertise.</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <h3>Precision Tooling Order</h3>
+            <p>
+              Produced durable fixtures and jigs for an industrial assembly line with on-time delivery.
+            </p>
+          </article>
+          <article class="project-card">
+            <h3>Machine Component Run</h3>
+            <p>
+              Delivered machined components for heavy equipment with tight tolerance inspection and tracking.
+            </p>
+          </article>
+          <article class="project-card">
+            <h3>Supplier Fulfillment</h3>
+            <p>
+              Managed material procurement and supplier costs while keeping orders aligned to customer timelines.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section">
+        <div class="contact-card">
+          <div>
+            <p class="section-label">Start Your Order</p>
+            <h2>Request a quote or set up your company login.</h2>
+            <p>
+              Share your part requirements, quantities, and deadline so we can plan production and material sourcing.
+            </p>
+          </div>
+          <form class="contact-form">
+            <label>
+              Name
+              <input type="text" name="name" placeholder="Your name" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="you@example.com" required />
+            </label>
+            <label>
+              Contact number
+              <input type="tel" name="phone" placeholder="+123 456 7890" />
+            </label>
+            <label>
+              Project Details
+              <textarea name="details" rows="5" placeholder="Describe parts or tools needed" required></textarea>
+            </label>
+            <label>
+              Upload project file (JPG/PDF)
+              <input type="file" name="projectFile" accept=".jpg,.jpeg,application/pdf" />
+            </label>
+            <p class="form-help">The Head team can accept or decline this inquiry in the dashboard.</p>
+            <p id="contact-form-error" class="form-error"></p>
+            <button type="submit" class="button button-primary">Send Inquiry</button>
+          </form>
+          <div id="quote-status-panel" class="quote-status-panel">
+            <h3>Quote request status</h3>
+            <div id="quote-status-list">
+              <p class="form-help">After you submit an inquiry, any accepted or declined updates will appear here.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Keen Technologies. Precision hardware delivered with clarity.</p>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

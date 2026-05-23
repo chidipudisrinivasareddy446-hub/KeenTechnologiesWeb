@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Keen Technologies | Accountant Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="dashboard-header">
+      <div>
+        <h1 class="page-title">Accountant Dashboard</h1>
+        <p class="page-subtitle">Track spending, material investment, and company cash flow.</p>
+      </div>
+      <div>
+        <a class="button button-secondary" href="login.html">Logout</a>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="page-panel">
+        <div class="section-intro">
+          <p class="section-label">Manage Expenses</p>
+          <h2>Add or edit expense entries and keep the accounting updated.</h2>
+        </div>
+        <form id="expense-form" class="dashboard-form">
+          <input type="hidden" id="edit-index" value="" />
+          <label>
+            Date
+            <input type="date" name="date" required />
+          </label>
+          <label>
+            Category
+            <select name="category" required>
+              <option value="Materials">Materials</option>
+              <option value="Labor">Labor</option>
+              <option value="Overhead">Overhead</option>
+              <option value="Supplies">Supplies</option>
+              <option value="Other">Other</option>
+            </select>
+          </label>
+          <label>
+            Description
+            <input type="text" name="description" placeholder="Material purchase or service fee" required />
+          </label>
+          <label>
+            Amount
+            <input type="number" name="amount" min="0" placeholder="10000" required />
+          </label>
+          <label>
+            Status
+            <select name="status" required>
+              <option value="Paid">Paid</option>
+              <option value="Processing">Processing</option>
+              <option value="Pending">Pending</option>
+            </select>
+          </label>
+          <p id="expense-form-error" class="form-error"></p>
+          <div class="form-row">
+            <button type="submit" class="button button-primary" id="expense-submit">Save Expense</button>
+            <button type="button" class="button button-secondary" id="expense-reset">Reset</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="page-panel">
+        <div class="section-intro">
+          <p class="section-label">Expense Report</p>
+          <h2>All company finances in one place for quick decision-making.</h2>
+        </div>
+        <div class="table-container">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Category</th>
+                <th>Description</th>
+                <th>Amount</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="expense-table"></tbody>
+          </table>
+        </div>
+      </div>
+
+    </main>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

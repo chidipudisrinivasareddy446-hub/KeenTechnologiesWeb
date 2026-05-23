@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Keen Technologies | Head Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="dashboard-header">
+      <div>
+        <h1 class="page-title">Head Dashboard</h1>
+        <p class="page-subtitle">Monitor orders, tool status, and company finances in one place.</p>
+      </div>
+      <div>
+        <a class="button button-secondary" href="login.html">Logout</a>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="summary-grid">
+        <div class="summary-card">
+          <strong>Active orders</strong>
+          <p class="stat" id="summary-orders">0</p>
+        </div>
+        <div class="summary-card">
+          <strong>Pending tools</strong>
+          <p class="stat" id="summary-pending">0</p>
+        </div>
+        <div class="summary-card">
+          <strong>Completed tools</strong>
+          <p class="stat" id="summary-completed">0</p>
+        </div>
+      </div>
+
+      <div class="page-panel">
+        <div class="section-intro">
+          <p class="section-label">Add New Order</p>
+          <h2>Submit a new order with part details and a drawing upload.</h2>
+        </div>
+        <form id="new-order-form" class="dashboard-form">
+          <label>
+            Order ID
+            <input type="text" name="orderId" placeholder="ORD-1005" required />
+          </label>
+          <label>
+            Tool name
+            <input type="text" name="toolName" placeholder="Cutting fixture" required />
+          </label>
+          <label>
+            Quantity
+            <input type="number" name="quantity" min="1" placeholder="10" required />
+          </label>
+          <label>
+            Due date
+            <input type="date" name="dueDate" required />
+          </label>
+          <label>
+            Estimated cost
+            <input type="number" name="cost" min="0" placeholder="10000" required />
+          </label>
+          <label>
+            Tool file (JPG/PDF)
+            <input type="file" name="toolFile" accept="image/jpeg,image/png,application/pdf" />
+          </label>
+          <p id="order-form-error" class="form-error"></p>
+          <div class="form-row">
+            <button type="submit" class="button button-primary">Add Order</button>
+            <button type="reset" class="button button-secondary">Clear</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="page-panel">
+        <div class="section-intro">
+          <p class="section-label">Production Progress</p>
+          <h2>See current order progress and approval status at a glance.</h2>
+        </div>
+        <div id="progress-list" class="progress-list"></div>
+      </div>
+
+      <div class="page-panel">
+        <div class="section-intro">
+          <p class="section-label">Order Tracker</p>
+          <h2>Update order status and view the latest production pipeline.</h2>
+        </div>
+        <div class="table-container">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Order ID</th>
+                <th>Tool / Part</th>
+                <th>Quantity</th>
+                <th>Delivery Due</th>
+                <th>Status</th>
+                <th>Progress</th>
+                <th>Drawing</th>
+                <th>Cost</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="orders-table"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="page-panel">
+        <div class="section-intro">
+          <p class="section-label">Supplier Invoices</p>
+          <h2>Review material orders and supplier payment status.</h2>
+        </div>
+        <div class="table-container">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Supplier</th>
+                <th>Description</th>
+                <th>Amount</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="invoice-table"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="page-panel">
+        <div class="section-intro">
+          <p class="section-label">Quote Requests</p>
+          <h2>Review incoming quote inquiries from customers.</h2>
+        </div>
+        <div class="table-container">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Contact</th>
+                <th>Project details</th>
+                <th>File</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="quote-requests-table"></tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

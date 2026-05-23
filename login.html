@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Keen Technologies | Login</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="dashboard-header">
+      <div>
+        <h1 class="page-title">Keen Technologies Login</h1>
+        <p class="page-subtitle">Access the head or accountant portal to manage orders and finances.</p>
+      </div>
+      <div>
+        <a class="button button-secondary" href="index.html">Back to Home</a>
+      </div>
+    </header>
+
+    <main class="page-panel">
+      <div class="login-card">
+        <h2>Company access</h2>
+        <p>Use the matching role to open the correct dashboard. There are three head logins and one accountant login.</p>
+        <form class="login-form">
+          <label>
+            Role
+            <select name="role" required>
+              <option value="head">Head of Company</option>
+              <option value="accountant">Accountant</option>
+            </select>
+          </label>
+          <label>
+            Username
+            <input name="username" type="email" placeholder="head@keen.com" required />
+          </label>
+          <label>
+            Password
+            <input name="password" type="password" placeholder="Enter password" required />
+          </label>
+          <p id="login-error" class="form-error"></p>
+          <button type="submit" class="button button-primary">Login</button>
+        </form>
+        <div class="note-box">
+          <p>Sample credentials:</p>
+          <p><strong>Head 1:</strong> head1@keen.com / head123</p>
+          <p><strong>Head 2:</strong> head2@keen.com / head123</p>
+          <p><strong>Head 3:</strong> head3@keen.com / head123</p>
+          <p><strong>Accountant:</strong> accountant@keen.com / acct123</p>
+        </div>
+      </div>
+    </main>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
